@@ -14,10 +14,11 @@ Gratis &nbsp;·&nbsp; Tanpa Iklan &nbsp;·&nbsp; Tanpa Langganan
 
 ---
 
-
 **[Unduh Aplikasi](https://github.com/DyoRizqal/koinci/releases)**
 &nbsp;·&nbsp;
 [Kebijakan Privasi](./PRIVACY.md)
+&nbsp;·&nbsp;
+[Keamanan](./SECURITY.md)
 &nbsp;·&nbsp;
 [Laporkan Kendala](https://github.com/DyoRizqal/koinci/issues)
 
