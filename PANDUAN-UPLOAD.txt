@@ -1,0 +1,3 @@
+KOINCI — Website final
+Ekstrak ZIP, upload index.html, style.css, app.js, assets/ dan terms/ ke root repository DyoRizqal/koinci. TERMS.md disertakan jika ingin menyelaraskan dokumen. Jangan hapus README, PRIVACY, SECURITY, CHANGELOG. Aktifkan Pages dari main / (root).
+Galeri 01–07 menggunakan mockup HD, data simulasi.
