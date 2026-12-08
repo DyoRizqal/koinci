@@ -16,11 +16,15 @@ Gratis &nbsp;·&nbsp; Tanpa Iklan &nbsp;·&nbsp; Tanpa Langganan
 
 **[Unduh Aplikasi](https://github.com/DyoRizqal/koinci/releases)**
 &nbsp;·&nbsp;
+[Riwayat Versi](./CHANGELOG.md)
+&nbsp;·&nbsp;
+[Laporkan Kendala](https://github.com/DyoRizqal/koinci/issues)
+
 [Kebijakan Privasi](./PRIVACY.md)
 &nbsp;·&nbsp;
 [Keamanan](./SECURITY.md)
 &nbsp;·&nbsp;
-[Laporkan Kendala](https://github.com/DyoRizqal/koinci/issues)
+[Ketentuan Penggunaan](./TERMS.md)
 
 
 </div>
