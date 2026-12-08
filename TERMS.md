@@ -1,142 +1,81 @@
-
 # Ketentuan Penggunaan KOINCI
 
-**Berlaku sejak:** 8 Desember 2026  
-**Pengembang:** DyoRizqal
+**Berlaku sejak / diperbarui:** 8 Desember 2026  
+**Pengembang:** DyoRizqal  
+**Versi dokumen:** 1.1
 
-## 1. Ketentuan Umum
+[Baca versi website](https://dyorizqal.github.io/koinci/terms/)
 
-KOINCI merupakan aplikasi pengelolaan keuangan pribadi
-yang dikembangkan secara independen untuk membantu
-pengguna mencatat, merencanakan, dan memahami kondisi
-keuangan pribadi.
+## 1. Tentang KOINCI
 
-Dengan menggunakan KOINCI, pengguna dianggap telah
-membaca dan memahami ketentuan penggunaan ini.
+KOINCI adalah aplikasi pengelolaan keuangan pribadi untuk Android yang dikembangkan secara independen oleh DyoRizqal. Ketentuan ini menjelaskan penggunaan aplikasi, distribusi resmi, dukungan sukarela, serta hak dan tanggung jawab pengguna dan pengembang.
 
-## 2. Penggunaan Aplikasi
+Dengan menggunakan aplikasi, pengguna diharapkan membaca dan memahami ketentuan ini serta [Kebijakan Privasi](./PRIVACY.md) KOINCI.
 
-KOINCI dapat digunakan secara gratis untuk keperluan
-pengelolaan keuangan pribadi.
+## 2. Akses dan penggunaan aplikasi
 
-Pengguna tidak diperkenankan:
+KOINCI dapat digunakan secara gratis untuk keperluan pengelolaan keuangan pribadi. Tidak ada kewajiban berlangganan atau memberikan dukungan finansial untuk menggunakan fitur yang tersedia.
 
-- Menggunakan aplikasi untuk aktivitas yang melanggar hukum.
-- Mendistribusikan aplikasi yang telah dimodifikasi
-  dengan mengatasnamakan pengembang resmi.
-- Menggunakan identitas KOINCI untuk aktivitas penipuan.
-- Menghapus atau memalsukan identitas pengembang.
-- Menjual kembali aplikasi tanpa izin pengembang.
+Gunakan aplikasi secara sah dan bertanggung jawab. Pengguna tidak diperkenankan melakukan penipuan dengan identitas KOINCI, menyebarkan aplikasi yang telah dimodifikasi seolah-olah merupakan rilis resmi, menyalahgunakan sistem, atau menjual kembali aplikasi tanpa izin pengembang.
 
-## 3. Ketersediaan Layanan
+## 3. Fungsi dan informasi keuangan
 
-KOINCI dikembangkan dengan pendekatan offline-first.
+KOINCI merupakan alat bantu pencatatan, bukan bank, dompet digital, penyedia pinjaman, atau layanan penasihat keuangan. Pengguna memasukkan dan mengelola informasi keuangannya sendiri.
 
-Pengembang berupaya menjaga kualitas, stabilitas,
-dan keamanan aplikasi melalui pemeliharaan serta
-pembaruan secara berkala.
+Perhitungan jatah belanja, kalender saldo, simulasi belanja, rekap, dan proyeksi merupakan estimasi berdasarkan data dan asumsi yang dimasukkan pengguna. Hasilnya dapat berbeda dari kondisi keuangan sebenarnya. Periksa saldo, tagihan, tanggal, dan informasi penting secara mandiri sebelum mengambil keputusan.
 
-Namun, pengembang tidak menjamin bahwa aplikasi
-akan selalu terbebas dari kesalahan, gangguan,
-atau keterbatasan teknis.
+Notifikasi pengingat dapat dipengaruhi izin, pengaturan baterai, atau kondisi perangkat. KOINCI tidak menjamin seluruh pengingat akan selalu terkirim tepat waktu.
 
-## 4. Informasi Keuangan
+## 4. Data, privasi, dan pencadangan
 
-KOINCI merupakan alat bantu pencatatan dan
-pengelolaan keuangan pribadi.
+Fungsi utama KOINCI dirancang dengan pendekatan offline-first. Tautan eksternal, unduhan, dan dukungan sukarela dapat memerlukan koneksi internet. Informasi lebih lanjut tersedia dalam [Kebijakan Privasi](./PRIVACY.md).
 
-Informasi, statistik, dan perhitungan dalam aplikasi
-tidak dimaksudkan sebagai nasihat investasi,
-perbankan, perpajakan, maupun konsultasi finansial
-profesional.
+Jaga keamanan perangkat dan akses terhadap aplikasi. Lakukan pencadangan data menggunakan mekanisme yang tersedia dan periksa hasilnya sebelum menghapus aplikasi, mengatur ulang perangkat, mengganti perangkat, atau memperbarui versi.
 
-Keputusan finansial tetap menjadi tanggung jawab
-masing-masing pengguna.
+Jangan memasukkan atau membagikan PIN perbankan, kata sandi, OTP, atau informasi sensitif yang tidak diperlukan. Jangan sertakan data keuangan pribadi dalam laporan publik.
 
-## 5. Data dan Pencadangan
+## 5. Versi beta, pembaruan, dan kompatibilitas
 
-Pengguna bertanggung jawab untuk:
+KOINCI v0.25.1 merupakan versi Public Beta. Fitur dapat berubah dan masih mungkin memiliki bug, keterbatasan, atau masalah kompatibilitas.
 
-- Menjaga keamanan perangkat pribadi.
-- Memastikan ketepatan informasi yang dimasukkan.
-- Melakukan pencadangan data secara berkala.
-- Memeriksa ketersediaan backup sebelum menghapus
-  aplikasi atau mengganti perangkat.
+Pengembang berupaya memelihara aplikasi secara wajar, tetapi tidak menjanjikan jadwal pembaruan tertentu, dukungan seluruh perangkat, atau ketersediaan fitur tanpa gangguan. Pengguna disarankan menggunakan rilis resmi yang sesuai dengan perangkatnya.
 
-Pengelolaan informasi pengguna dijelaskan lebih lanjut
-dalam [Kebijakan Privasi](./PRIVACY.md).
+## 6. Distribusi resmi dan keamanan
 
-## 6. Dukungan Sukarela
+Unduh APK melalui [GitHub Releases resmi KOINCI](https://github.com/DyoRizqal/koinci/releases). Periksa versi, informasi tanda tangan digital, dan checksum SHA-256 yang tersedia untuk rilis terkait.
 
-KOINCI dapat digunakan tanpa biaya berlangganan
-atau kewajiban memberikan dukungan finansial.
+Laporan pemindaian antivirus hanya berlaku untuk file yang diperiksa pada saat pemeriksaan; hasil tersebut bukan sertifikasi atau jaminan keamanan mutlak. Jangan menonaktifkan Google Play Protect. Jika muncul peringatan malware, hentikan instalasi dan laporkan.
 
-Dukungan sukarela kepada pengembang merupakan
-bentuk apresiasi yang dapat membantu pengembangan,
-pemeliharaan, dan peningkatan kualitas aplikasi.
+Pengembang tidak dapat memastikan integritas APK yang diperoleh dari sumber tidak resmi atau telah diubah pihak lain. Informasi verifikasi dan pelaporan kerentanan tersedia dalam [Kebijakan Keamanan](./SECURITY.md).
 
-Pemberian dukungan tidak menjadi persyaratan
-untuk mengakses fitur KOINCI.
+## 7. Dukungan sukarela melalui Saweria
 
-Transaksi melalui layanan pihak ketiga mengikuti
-ketentuan penyedia pembayaran terkait.
+Dukungan finansial kepada pengembang sepenuhnya opsional. Dukungan dapat digunakan untuk pengembangan fitur, pemeliharaan, perbaikan bug, publikasi, serta apresiasi waktu dan tenaga pengembang.
 
-## 7. Hak Kekayaan Intelektual
+Dukungan bukan biaya pembelian fitur, langganan, investasi, simpanan, atau jaminan atas fitur dan jadwal rilis tertentu. Pengguna yang tidak memberikan dukungan tetap dapat menggunakan fitur gratis yang tersedia.
 
-Nama, identitas visual, logo, maskot, desain,
-dan komponen orisinal KOINCI merupakan bagian
-dari kekayaan intelektual pengembang.
+Dukungan diproses oleh Saweria melalui halaman eksternal [https://saweria.co/dyorizqal](https://saweria.co/dyorizqal). Biaya, metode pembayaran, pemrosesan transaksi, kebijakan pengembalian dana, serta pengelolaan data pembayaran mengikuti ketentuan penyedia tersebut dan hukum yang berlaku. Periksa nominal sebelum mengonfirmasi pembayaran. Untuk kendala transaksi, hubungi penyedia pembayaran dan pengembang melalui kanal resmi.
 
-Komponen pihak ketiga tetap tunduk pada lisensi
-dan ketentuan pemiliknya masing-masing.
+## 8. Hak kekayaan intelektual
 
-Repository publik KOINCI merupakan kanal distribusi
-resmi dan tidak secara otomatis memberikan lisensi
-atas source code aplikasi.
+Hak atas nama, identitas visual, logo, maskot, desain, dan kode orisinal KOINCI yang dimiliki pengembang tetap berada pada pengembang. Hak atas komponen pihak ketiga mengikuti lisensi masing-masing.
 
-## 8. Distribusi Resmi
+Repository publik KOINCI merupakan kanal dokumentasi dan distribusi. Ketersediaan APK dan dokumentasi tidak dengan sendirinya memberikan lisensi untuk mengambil, menjual, atau mengatasnamakan source code aplikasi. Hak pengguna yang diberikan oleh hukum dan lisensi komponen pihak ketiga tetap berlaku.
 
-Aplikasi KOINCI tersedia melalui kanal resmi:
+## 9. Batasan tanggung jawab
 
-https://github.com/DyoRizqal/koinci/releases
+Pengembang berupaya menyediakan aplikasi yang berkualitas dan aman. Sepanjang diizinkan oleh hukum yang berlaku, aplikasi disediakan sesuai kondisi dan ketersediaannya; pengembang tidak menjamin ketepatan seluruh perhitungan, bebas kesalahan, atau kompatibilitas dengan setiap perangkat.
 
-Pengembang tidak dapat menjamin integritas aplikasi
-yang diperoleh dari sumber tidak resmi.
+Pengguna bertanggung jawab atas keputusan finansialnya, ketepatan data yang dimasukkan, serta keamanan perangkat dan pencadangan. Ketentuan ini tidak menghapus hak pengguna, tanggung jawab yang tidak dapat dikecualikan, atau perlindungan konsumen yang berlaku.
 
-Informasi verifikasi aplikasi tersedia pada
-[Security Policy](./SECURITY.md).
+## 10. Perubahan ketentuan
 
-## 9. Batasan Tanggung Jawab
+Ketentuan dapat diperbarui untuk mengikuti perkembangan fitur, distribusi, atau ketentuan hukum. Versi dan tanggal pembaruan akan dicantumkan pada halaman ini dan repository resmi. Pengguna dianjurkan membaca perubahan yang relevan sebelum melanjutkan penggunaan.
 
-Pengembang berupaya menyediakan aplikasi yang
-berfungsi dengan baik dan aman.
+## 11. Kontak, masukan, dan pelaporan
 
-Sepanjang diizinkan oleh hukum yang berlaku,
-pengembang tidak bertanggung jawab atas kerugian
-yang timbul akibat penyalahgunaan aplikasi,
-modifikasi tidak resmi, atau keputusan finansial
-pengguna.
-
-Ketentuan ini tidak mengurangi hak pengguna yang
-dilindungi oleh hukum yang berlaku.
-
-## 10. Perubahan Ketentuan
-
-Ketentuan penggunaan dapat diperbarui seiring
-perkembangan aplikasi.
-
-Versi terbaru akan tersedia melalui repository
-resmi KOINCI.
-
-## 11. Kontak Pengembang
-
-Pertanyaan, masukan, dan laporan kendala dapat
-disampaikan melalui:
-
-https://github.com/DyoRizqal/koinci/issues
+Pertanyaan umum, usulan fitur, atau laporan bug dapat disampaikan melalui [GitHub Issues resmi KOINCI](https://github.com/DyoRizqal/koinci/issues). Untuk masalah keamanan yang sensitif, ikuti kanal pelaporan yang tercantum dalam [Kebijakan Keamanan](./SECURITY.md). Jangan menyertakan informasi pribadi atau data finansial pada laporan publik.
 
 ---
 
-© 2026 KOINCI. All rights reserved.
-
-Developed independently by DyoRizqal.
+© 2026 KOINCI · DyoRizqal
