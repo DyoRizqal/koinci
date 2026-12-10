@@ -1,31 +1,25 @@
-
 <div align="center">
+
+<img src="./assets/app-icon.png" width="112" alt="KOINCI App Icon" />
 
 # KOINCI
 
 ### Small steps. Better finances.
 
-Aplikasi pencatatan keuangan pribadi yang membantu
-kamu membangun kebiasaan finansial yang lebih baik.
+Teman finansial pribadi untuk memahami pengeluaran, merencanakan kebutuhan,<br />
+dan membangun kebiasaan keuangan yang lebih baik.
 
 **Android · v0.25.1 · Public Beta**
 
-Gratis &nbsp;·&nbsp; Tanpa Iklan &nbsp;·&nbsp; Tanpa Langganan
+Gratis &nbsp;·&nbsp; Tanpa Iklan &nbsp;·&nbsp; Tanpa Langganan &nbsp;·&nbsp; Offline-First
 
----
+[![Website](https://img.shields.io/badge/Website-KOINCI-15604c?style=for-the-badge)](https://dyorizqal.github.io/koinci/)
+[![Download APK](https://img.shields.io/badge/Download-Android_APK-123d32?style=for-the-badge&logo=android&logoColor=white)](https://github.com/DyoRizqal/koinci/releases/download/v0.25.1/KOINCI-v0.25.1.apk)
 
-**[Unduh Aplikasi](https://github.com/DyoRizqal/koinci/releases)**
-&nbsp;·&nbsp;
-[Riwayat Versi](./CHANGELOG.md)
-&nbsp;·&nbsp;
-[Laporkan Kendala](https://github.com/DyoRizqal/koinci/issues)
-
-[Kebijakan Privasi](./PRIVACY.md)
-&nbsp;·&nbsp;
-[Keamanan](./SECURITY.md)
-&nbsp;·&nbsp;
-[Ketentuan Penggunaan](./TERMS.md)
-
+[Website Resmi](https://dyorizqal.github.io/koinci/) &nbsp;·&nbsp;
+[Semua Rilis](https://github.com/DyoRizqal/koinci/releases) &nbsp;·&nbsp;
+[Riwayat Versi](./CHANGELOG.md) &nbsp;·&nbsp;
+[Feedback](https://github.com/DyoRizqal/koinci/issues)
 
 </div>
 
@@ -33,93 +27,87 @@ Gratis &nbsp;·&nbsp; Tanpa Iklan &nbsp;·&nbsp; Tanpa Langganan
 
 ## Tentang KOINCI
 
-KOINCI merupakan aplikasi pengelolaan keuangan pribadi
-yang dikembangkan secara independen untuk membantu
-pengguna membangun kebiasaan finansial yang lebih baik.
+KOINCI adalah aplikasi pengelolaan keuangan pribadi yang dikembangkan secara independen untuk membantu pengguna memahami kondisi finansial, mengelola pengeluaran, dan mempersiapkan kebutuhan mendatang.
 
-Dengan pendekatan offline-first, KOINCI dirancang
-agar pengguna dapat mengelola keuangan secara praktis
-tanpa bergantung pada koneksi internet.
+Lebih dari sekadar pencatatan transaksi, KOINCI membantu pengguna memperkirakan jatah belanja harian hingga pemasukan berikutnya berdasarkan saldo, tagihan, dan cadangan yang direncanakan.
+
+Dengan pendekatan **offline-first**, fungsi utama KOINCI dirancang agar dapat digunakan tanpa bergantung pada koneksi internet.
 
 ## Fitur Utama
 
-| Fitur | Deskripsi |
+| Fitur | Pengalaman Pengguna |
 |---|---|
-| Beranda | Ringkasan kondisi keuangan pribadi |
-| Transaksi | Pencatatan pemasukan dan pengeluaran |
-| Rekap | Statistik dan analisis keuangan |
-| Rencana | Perencanaan dan target finansial |
-| Pengingat | Notifikasi pengingat tagihan |
-| Personalisasi | Pengaturan sesuai kebutuhan pengguna |
+| Beranda | Ringkasan saldo, estimasi jatah belanja harian, dan kondisi keuangan. |
+| Transaksi | Pencatatan pemasukan dan pengeluaran sehari-hari. |
+| Rekap | Ringkasan transaksi dan analisis pola pengeluaran. |
+| Rencana | Pengelolaan tagihan, cadangan, dan periode pemasukan. |
+| Kalender Saldo | Gambaran proyeksi saldo berdasarkan informasi dan rencana pengguna. |
+| Simulasi Belanja | Memperkirakan dampak rencana pengeluaran terhadap kondisi keuangan. |
+| Pengingat | Notifikasi pengingat tagihan melalui perangkat. |
+| Personalisasi | Pengaturan aplikasi sesuai kebutuhan pengguna. |
+
+## Tampilan Aplikasi
+
+<div align="center">
+  <img src="./assets/screenshots/02-beranda.webp" width="29%" alt="Beranda KOINCI" />
+  <img src="./assets/screenshots/03-transaksi.webp" width="29%" alt="Transaksi KOINCI" />
+  <img src="./assets/screenshots/07-kalender.webp" width="29%" alt="Kalender Saldo KOINCI" />
+</div>
+
+<div align="center">
+  <sub>Mockup promosi menggunakan data simulasi. Tampilan aplikasi dapat berbeda.</sub>
+  <br />
+  <a href="https://dyorizqal.github.io/koinci/#tampilan">Jelajahi galeri aplikasi di website resmi →</a>
+</div>
 
 ## Prinsip Pengembangan
 
-- **Free to Use** — Gratis untuk digunakan.
-- **Ad-Free** — Tanpa iklan yang mengganggu.
+- **Free to Use** — Seluruh fitur dapat digunakan secara gratis.
+- **Ad-Free** — Pengalaman penggunaan tanpa iklan.
 - **No Subscription** — Tanpa biaya berlangganan.
 - **Offline-First** — Fungsi utama tersedia secara offline.
-- **Privacy-Focused** — Mengutamakan privasi pengguna.
+- **Privacy-Focused** — Privasi pengguna menjadi pertimbangan dalam pengembangan aplikasi.
 
-## Keamanan & Transparansi
+## Unduh & Instalasi
 
-APK KOINCI dilengkapi tanda tangan digital menggunakan
-RSA 2048-bit dan APK Signature Scheme v2.
+KOINCI tersedia untuk perangkat Android melalui website resmi dan GitHub Releases.
 
-Informasi verifikasi tersedia bersama setiap rilis:
+1. Kunjungi [website resmi KOINCI](https://dyorizqal.github.io/koinci/).
+2. Pilih **Download untuk Android** untuk mengunduh APK.
+3. Buka file APK yang telah diunduh dan ikuti petunjuk instalasi perangkat.
+4. Jika diperlukan, izinkan instalasi dari sumber unduhan. Tetap aktifkan Google Play Protect.
+5. Buka KOINCI dan ikuti panduan awal.
 
-- SHA-256 File Checksum
-- Signing Certificate Information
-- Security Scan Report
+Untuk informasi pembaruan dan aset verifikasi, kunjungi [GitHub Releases](https://github.com/DyoRizqal/koinci/releases).
 
-### Signing Certificate Fingerprint (SHA-256)
+## Keamanan & Privasi
 
-```
-524aad48879b5c1c7b2c84d77ac28bce2039a37e96721bf65aa97edcaf7210ed
-```
+KOINCI mengutamakan transparansi dalam distribusi aplikasi. APK resmi ditandatangani secara digital menggunakan RSA 2048-bit dan APK Signature Scheme v2.
 
-Hasil pemeriksaan keamanan tidak merupakan jaminan
-mutlak bahwa aplikasi bebas dari seluruh risiko.
+Informasi integritas file, sertifikat penandatanganan, dan laporan pemindaian keamanan tersedia bersama rilis resmi. Estimasi finansial di dalam aplikasi dihitung berdasarkan informasi yang dimasukkan pengguna.
 
-Unduh KOINCI hanya melalui kanal distribusi resmi.
+| Dokumentasi | Informasi |
+|---|---|
+| [Kebijakan Privasi](./PRIVACY.md) | Pengelolaan dan perlindungan informasi pengguna. |
+| [Kebijakan Keamanan](./SECURITY.md) | Verifikasi APK dan pelaporan kerentanan. |
+| [Ketentuan Penggunaan](https://dyorizqal.github.io/koinci/terms/) | Ketentuan penggunaan aplikasi. |
+| [Riwayat Versi](./CHANGELOG.md) | Catatan pembaruan dan perubahan aplikasi. |
 
-## Instalasi
+## Public Beta & Feedback
 
-1. Buka halaman Releases.
-2. Unduh file APK sesuai versi yang tersedia.
-3. Buka file APK pada perangkat Android.
-4. Ikuti petunjuk instalasi perangkat.
-5. Biarkan Google Play Protect melakukan pemeriksaan.
+KOINCI saat ini berada dalam tahap **Public Beta**, dengan fokus pada stabilitas, akurasi perhitungan, dan pengalaman penggunaan sehari-hari.
 
-## Status Pengembangan
+Saran, ide, dan laporan kendala dapat disampaikan melalui [GitHub Issues](https://github.com/DyoRizqal/koinci/issues). Sertakan versi aplikasi dan langkah reproduksi apabila melaporkan bug, tanpa menyertakan informasi pribadi atau data keuangan sensitif.
 
-KOINCI saat ini berada dalam tahap Public Beta.
+Untuk laporan kerentanan keamanan, ikuti prosedur pada [SECURITY.md](./SECURITY.md).
 
-Masukan dan laporan kendala dari pengguna sangat
-dihargai untuk penyempurnaan aplikasi.
+## Dukung Pengembangan
 
-Disarankan melakukan backup data secara berkala.
+KOINCI dikembangkan secara independen dengan komitmen untuk menghadirkan aplikasi keuangan pribadi yang sederhana, bermanfaat, dan dapat diakses secara gratis.
 
-## Dukung Pengembangan KOINCI
+Dukungan sukarela membantu pengembangan fitur, pemeliharaan, serta peningkatan kualitas aplikasi. Dukungan bukan syarat penggunaan dan tidak membuka fitur eksklusif.
 
-KOINCI dikembangkan secara independen dengan komitmen
-untuk memberikan pengalaman pengelolaan keuangan
-yang sederhana dan dapat diakses secara gratis.
-
-Dukungan sukarela membantu pengembangan fitur,
-pemeliharaan, perbaikan bug, serta peningkatan
-kualitas aplikasi.
-
-Seluruh dukungan bersifat sukarela dan tidak
-menjadi syarat penggunaan aplikasi.
-
-## Official Distribution
-
-Repository ini merupakan kanal distribusi resmi KOINCI,
-bukan repository source code aplikasi.
-
-- Developer: DyoRizqal
-- Platform: Android
-- Distribution: GitHub Releases
+[![Dukung KOINCI](https://img.shields.io/badge/Dukung_KOINCI-Saweria-15604c?style=for-the-badge)](https://saweria.co/dyorizqal)
 
 ---
 
@@ -129,7 +117,11 @@ bukan repository source code aplikasi.
 
 *Your personal finance companion.*
 
-Independently developed. Community supported.
+Developed independently by [DyoRizqal](https://github.com/DyoRizqal).
+
+[Official Website](https://dyorizqal.github.io/koinci/) &nbsp;·&nbsp;
+[Official Releases](https://github.com/DyoRizqal/koinci/releases) &nbsp;·&nbsp;
+[Terms of Use](https://dyorizqal.github.io/koinci/terms/)
 
 © 2026 KOINCI. All rights reserved.
 
